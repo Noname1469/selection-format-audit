@@ -1,0 +1,18 @@
+{
+  "explanation": {
+    "calls": 12480,
+    "seconds": 134730.480734
+  },
+  "slot": {
+    "calls": 9204,
+    "seconds": 1747.434309
+  },
+  "skywork": {
+    "calls": 99840,
+    "seconds": 8481.650085
+  },
+  "mistral": {
+    "calls": 99840,
+    "seconds": 41177.656472
+  }
+}

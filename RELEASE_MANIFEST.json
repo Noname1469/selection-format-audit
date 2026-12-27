@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "artifact_version": "1.0.0",
+  "protocol_version": "5.0.0",
+  "scope": "Paired selection analysis and optional local model comparison",
+  "input_plan": "study_plan.json",
+  "items": 1040,
+  "positions": 12480,
+  "scores": 199680,
+  "license": "MIT",
+  "coverage": "All files except this manifest and SHA256SUMS.txt",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "ea17b8ff70d6654000d6240780cabe92e9d31bdd27c87c3a5abc6c921277c025",
+      "role": "git settings",
+      "bytes": 33
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "714c0eb43a5ef6319c5a7a84f4934fcb5fd74e37b3374c7a98a88718f4a00ec3",
+      "role": "git settings",
+      "bytes": 92
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a37f9d92e38dc4df735859b2b7b04503093286d1dab5528af3d69a5e29c19068",
+      "role": "license",
+      "bytes": 1072
+    },
+    {
+      "path": "LICENSE_GSM8K.txt",
+      "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b",
+      "role": "requirements or notice",
+      "bytes": 1062
+    },
+    {
+      "path": "METHODS.md",
+      "sha256": "f81cd5fd431872352001a7321a710ab8377e59d3c1992c574f679c18d803348a",
+      "role": "documentation",
+      "bytes": 6701
+    },
+    {
+      "path": "README.md",
+      "sha256": "4737a24433790b701e65b4718f8eae0c3f0485cf2bdb2c3b7229d19bd0d106ac",
+      "role": "overview",
+      "bytes": 4512
+    },
+    {
+      "path": "by_item.csv",
+      "sha256": "25a7207cdd5c2605cfdfc091b323b201e7953ab3dda47b3f7aa6d75e0120b4d5",
+      "role": "derived data",
+      "bytes": 30600
+    },
+    {
+      "path": "check_crossings.py",
+      "sha256": "983399f9bb647ad1fef8a97b9a68c599e402a92c6d82da2d927a54498a38ba8e",
+      "role": "analysis or verification code",
+      "bytes": 3568
+    },
+    {
+      "path": "check_panel.py",
+      "sha256": "bc3b9b8dcda089d32a1a6c7e5cea8893791e7e6de0c6650debb5486947f32fb3",
+      "role": "analysis or verification code",
+      "bytes": 5913
+    },
+    {
+      "path": "figures.py",
+      "sha256": "73131a45f83c19a0d5c7f4ff7c24c008927693c73196cd53b360fe6d75d921c0",
+      "role": "analysis or verification code",
+      "bytes": 4704
+    },
+    {
+      "path": "figures/crossings.pdf",
+      "sha256": "ecb070924f5da45c9fdf26caaeced5760cce1ca91f65ee56e73e05d473b37ebc",
+      "role": "figure",
+      "bytes": 18881
+    },
+    {
+      "path": "figures/winrates.pdf",
+      "sha256": "e33af42c6bc1f749903ae8203729d4d6f12a23e115a65d1d2a4f89bb576f8729",
+      "role": "figure",
+      "bytes": 13917
+    },
+    {
+      "path": "inference.py",
+      "sha256": "1362c42c6533e9245186ffe6875fad24f57f2040dda81a79f02af62ad3a8557f",
+      "role": "analysis or verification code",
+      "bytes": 16368
+    },
+    {
+      "path": "panel.csv",
+      "sha256": "c904b932bb58096d4e2edf1ffa1fe049f204809517a5eb4fe5b7434c7afda446",
+      "role": "scored panel",
+      "bytes": 1791411
+    },
+    {
+      "path": "questions.json",
+      "sha256": "89975122fa821c35061407b1841437c629c6aae2ebc7964f25c870f57a5d37d5",
+      "role": "benchmark",
+      "bytes": 297993
+    },
+    {
+      "path": "render_checks.json",
+      "sha256": "70da6d50153f48451804d85d44b512fc698dc39bcfd86467dfc6bf3b6757d8bf",
+      "role": "derived data",
+      "bytes": 351
+    },
+    {
+      "path": "replay.py",
+      "sha256": "866236127f4ef473e207a5cebfc1b5c76c3785f8b4bf23a21ed0d32b74fa9ccd",
+      "role": "analysis or verification code",
+      "bytes": 16415
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "4f44c3ff54a41f289aead5a8cd832d6f2ebd5888dc4c99131858d48f03aa4e0b",
+      "role": "analysis or verification code",
+      "bytes": 3255
+    },
+    {
+      "path": "requirements-gpu.txt",
+      "sha256": "a38e2f4d60111ab5de9386e1828d2caeaf8c4e288fdb7f79a1be4e044806ae25",
+      "role": "requirements or notice",
+      "bytes": 166
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4c40934e438ae009a1eb0b5a9322cce029fba6ca1af6e314c088c1957cee0c04",
+      "role": "requirements or notice",
+      "bytes": 32
+    },
+    {
+      "path": "settings.json",
+      "sha256": "dc7955d10c69f19501809f583ea1b99eceb38f8d71b5c0f296d95ca5b95b78c1",
+      "role": "protocol",
+      "bytes": 1123
+    },
+    {
+      "path": "snapshots.json",
+      "sha256": "387b29156b7095a513847b6a136369d99c7fd426551c987e2918aef69b5abd4c",
+      "role": "models",
+      "bytes": 5892
+    },
+    {
+      "path": "solutions.jsonl.gz",
+      "sha256": "5e2a79dcb91ac8187fd425f62c80b1d1908f33326b46666c72c41173dfecc5fb",
+      "role": "fixed model outputs",
+      "bytes": 1957578
+    },
+    {
+      "path": "statistics.json",
+      "sha256": "c1e92681736374066f944587e0bb6f830df13fb6e634f5d5e263d2180c7140d4",
+      "role": "derived data",
+      "bytes": 20043
+    },
+    {
+      "path": "study_plan.json",
+      "sha256": "ebbe5f3435768e71a1c00feafffbda2ac0fbdac94bd10a9daa541bbbfe66e1ec",
+      "role": "protocol",
+      "bytes": 1529
+    },
+    {
+      "path": "timings.json",
+      "sha256": "79f0f7da1dcd697ddc916491f9a91c7d51a73edfbc36a114678c9df2a37149cc",
+      "role": "derived data",
+      "bytes": 273
+    },
+    {
+      "path": "verify_gpu.py",
+      "sha256": "fcf83186353c97002cfd4432b62afcdb566f74f10e30f6e13878de2cbb05c912",
+      "role": "analysis or verification code",
+      "bytes": 4050
+    },
+    {
+      "path": "verify_inputs.py",
+      "sha256": "d86de7ce0d92ef3824422de72b8c3f57acc11d972d6f600b4eed765775524d50",
+      "role": "analysis or verification code",
+      "bytes": 2058
+    }
+  ]
+}

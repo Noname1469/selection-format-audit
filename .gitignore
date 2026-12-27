@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/
+*.safetensors
+*.pt
+*.log
+.DS_Store
+.env
+*_check.jsonl

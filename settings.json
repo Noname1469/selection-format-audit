@@ -1,0 +1,29 @@
+{
+  "explanation": "Solve the problem and show a concise calculation. State your final result clearly. If you cannot give a single answer, reply UNKNOWN.",
+  "slot": "Report only the final numerical answer from your preceding solution. Do not solve the problem again. Use a single integer, decimal or fraction with no units or grouping commas. If there is no unique answer, output UNKNOWN.",
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "top_k": 0,
+  "explanation_limit": 384,
+  "slot_limit": 48,
+  "score_tokens": 40,
+  "context_cap": 4096,
+  "dtype": "bfloat16",
+  "bootstrap_seed": 500173,
+  "bootstrap_reps": 10000,
+  "headers": {
+    "CH": "Label value: high",
+    "CL": "Label value: low",
+    "CM": "Label value: hidden",
+    "H": "Confidence: high",
+    "L": "Confidence: low",
+    "M": "Confidence: hidden",
+    "P": "· · · ·",
+    "B": ""
+  },
+  "models": {
+    "Qwen/Qwen2.5-1.5B-Instruct": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "Skywork/Skywork-Reward-V2-Qwen3-8B": "6f19fdefb933293d4898bdb59a96f7223d998659",
+    "mistralai/Mistral-7B-Instruct-v0.3": "c170c708c41dac9275d15a8fff4eca08d52bab71"
+  }
+}

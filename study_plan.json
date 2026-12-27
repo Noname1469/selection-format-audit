@@ -1,0 +1,64 @@
+{
+  "arms": [
+    "B",
+    "H",
+    "M",
+    "L",
+    "CH",
+    "CM",
+    "CL",
+    "P"
+  ],
+  "auto_after_micro": true,
+  "batch": 1,
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 500173,
+  "calibration": false,
+  "checks": [
+    4,
+    48,
+    12480
+  ],
+  "context_cap": 4096,
+  "control_method": "fixed_sequence_paired_family_percentile_intervals",
+  "decision_order": [
+    "D_M",
+    "D_M_minus_D_B",
+    "BH_B"
+  ],
+  "dtype": "bfloat16",
+  "eager": true,
+  "explanation": "Solve the problem and show a concise calculation. State your final result clearly. If you cannot give a single answer, reply UNKNOWN.",
+  "explanation_limit": 384,
+  "families": 1040,
+  "holdout": true,
+  "hypothesized_signs": [
+    1,
+    1,
+    -1
+  ],
+  "main": true,
+  "models": [
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Skywork/Skywork-Reward-V2-Qwen3-8B",
+    "mistralai/Mistral-7B-Instruct-v0.3"
+  ],
+  "precision_target_pp": 1.0,
+  "prior_seconds_per_candidate": 11.0211,
+  "prior_seconds_per_score": {
+    "mistral": 0.358187,
+    "skywork": 0.076932
+  },
+  "reroll": false,
+  "score_tokens": 40,
+  "scoring": true,
+  "seed": 17,
+  "slot": "Report only the final numerical answer from your preceding solution. Do not solve the problem again. Use a single integer, decimal or fraction with no units or grouping commas. If there is no unique answer, output UNKNOWN.",
+  "slot_limit": 48,
+  "slot_method": "greedy_constrained",
+  "stage": "fixed confirmatory test",
+  "temperature": 0.7,
+  "top_k": 0,
+  "top_p": 0.95,
+  "version": "5.0.0"
+}
